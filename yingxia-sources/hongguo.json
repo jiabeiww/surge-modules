@@ -1,0 +1,11 @@
+{
+  "sites": [
+    {
+      "key": "hongguo",
+      "name": "红果短剧",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/jiabeiww/surge-modules@main/yingxia-sources/hongguo.yxjs",
+      "ext": ""
+    }
+  ]
+}
